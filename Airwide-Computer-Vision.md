@@ -49,4 +49,5 @@ REQUEST FOR QUOTATION: xNAV 550
 -------------------------------
 http://www.3dtarget.it/eu/en/uav/uav-products/imu-ins/oxts-xnav-detail.html
 https://industrysearch.com.au/gps-inertial-navigation-system-xnav-200-500-and-the-new-550/p/118374
+https://oxts.com/products/xnav/
 
