@@ -45,4 +45,8 @@ https://gitlab.kitware.com/paraview/paraview/tree/master
 - other solutions
 http://dibotics.com
 
+REQUEST FOR QUOTATION: xNAV 550
+-------------------------------
+http://www.3dtarget.it/eu/en/uav/uav-products/imu-ins/oxts-xnav-detail.html
+
 
