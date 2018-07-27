@@ -53,3 +53,4 @@ https://oxts.com/products/xnav/
 
 - terrascan
 http://terrasolid.com/products/terrascanpage.php
+http://opentopography.org/blog/tools-lidar-point-cloud-filtering-classification
